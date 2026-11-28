@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SourceApi.LoadTests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="NBomber" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SourceApi.Fake\SourceApi.Fake.csproj" />
+  </ItemGroup>
+</Project>
